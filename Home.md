@@ -23,7 +23,7 @@ mysql:5.6.31
 
 deviny/fpm
 
-在上面的三個image中，前兩個都是官方的提供的，第三個則是我採用php官方的7.0重build的fpm image，
+在上面的三個image中，前兩個都是官方的提供的，第三個則是我採用php官方的7.1重build的fpm image，
 
 為什麼要重build php-fpm的image，是因為我要加入一些我會用到及Laravel會用到的擴充，
 
