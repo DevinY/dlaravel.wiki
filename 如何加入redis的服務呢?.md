@@ -2,9 +2,9 @@
 
 **一、加入自己的自訂的docker-compose-custom.yml檔。**
 
-例如: 可以用指令，拷貝docker-compose-mode1.yml成為docker-compose-custom.yml
+例如: 可以用指令，拷貝docker-compose-normal.yml成為docker-compose-custom.yml
 
-<pre>cp docker-compose-mode1.yml docker-compose-custom.yml</pre>
+<pre>cp docker-compose-normal.yml docker-compose-custom.yml</pre>
 
 因為docker-compose-custom.yml不會進行版本控制，
 
