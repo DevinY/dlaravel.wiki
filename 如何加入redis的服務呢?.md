@@ -40,13 +40,7 @@ laravel_web_1     nginx -g daemon off;             Up      127.0.0.1:3306->3306/
 **五、完成最後Laravel Project所需的設定步驟。**
 再來進入到Laravel專案中，將.env的
 
-把REDIS_HOST改為redis(因為我們上方自訂的docker-compose的servcie name為redis)。
-
-<pre>REDIS_HOST=redis</pre>
-
-然後到專案的config/session.php修改，採用redis
-
-<pre>'driver' => env('SESSION_DRIVER', '127.0.0.1'),</pre>
+<pre>REDIS_HOST=127.0.0.1</pre>
 
 最後，記得我們要透過composer安裝所需的依賴套件。
 
