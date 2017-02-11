@@ -20,13 +20,14 @@ centos                      6.8                 0cd976dc0a98        5 months ago
 ./dlaravel uninstall
 注意!!將清空所有的docker images及containers及在hosts內的所有*.dev設定(y/n)
 </pre>
-完成後，會發現，清的乾乾淨淨...:)
+完成後，再用指令檢測docker images及docker ps -a，會發現，清的乾乾淨淨...:)
 <pre>
 $docker images
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 $docker ps -a 
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 </pre>
+
 我再執行一次./dlaravel來重建 *.dev的hosts檔。
 這裡的運作方式非常單純的列出sites資料夾，並且改成127.0.0.1 nnnn.dev，
 調整後，再存回hosts。
@@ -36,7 +37,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 y
 </pre>
 
-最後，./console up啟動dlaravel的container。
+最後，./console up來啟動dlaravel的container。
 <pre>
 ./console up
 Creating network "laravel_default" with the default driver
