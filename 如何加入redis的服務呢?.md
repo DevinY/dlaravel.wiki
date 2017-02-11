@@ -38,16 +38,13 @@ laravel_web_1     nginx -g daemon off;             Up      127.0.0.1:3306->3306/
 </pre>
 
 **五、完成最後Laravel Project所需的設定步驟。**
-再來進入到Laravel，確認.env中設定了
+再來調整Laravel 5.4中的.env設定採用redis即可，例如: SESSION_DRIVER及CACHE_DRIVER。
 
 <pre>
+CACHE_DRIVER=redis
+SESSION_DRIVER=redis
+
 REDIS_HOST=127.0.0.1
-</pre>
-
-然後，去修改Laravel的config/session.php中的SESSION_DRIVER為'redis'
-如下:
-<pre>
- 'driver' => env('SESSION_DRIVER', 'redis'),
 </pre>
 
 最後，記得我們要透過composer安裝所需的依賴套件。
