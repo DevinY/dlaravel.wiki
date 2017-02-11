@@ -1,0 +1,1 @@
+[![Everything Is AWESOME](https://github.com/DevinY/dlaravel/raw/gh-pages/images/laravel-restful.png)](https://youtu.be/yfKtndlMBz4 "Everything Is AWESOME")
