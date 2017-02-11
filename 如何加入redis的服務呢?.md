@@ -38,9 +38,17 @@ laravel_web_1     nginx -g daemon off;             Up      127.0.0.1:3306->3306/
 </pre>
 
 **五、完成最後Laravel Project所需的設定步驟。**
-再來進入到Laravel專案中，將.env的
+再來進入到Laravel，確認.env中設定了
 
-<pre>REDIS_HOST=127.0.0.1</pre>
+<pre>
+REDIS_HOST=127.0.0.1
+</pre>
+
+然後，去修改Laravel的config/session.php中的SESSION_DRIVER為'redis'
+如下:
+<pre>
+ 'driver' => env('SESSION_DRIVER', 'redis'),
+</pre>
 
 最後，記得我們要透過composer安裝所需的依賴套件。
 
