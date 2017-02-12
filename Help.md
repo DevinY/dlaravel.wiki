@@ -1,0 +1,1 @@
+[![Fastway to create laravel dev environments by using d-larabel bash.](https://github.com/DevinY/dlaravel/raw/gh-pages/images/console-help.png)](https://www.youtube.com/watch?v=2hAbUthVEkQ "Fastway to create laravel dev environments by using d-larabel bash.")
