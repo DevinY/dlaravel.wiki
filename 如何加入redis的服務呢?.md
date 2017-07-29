@@ -1,4 +1,4 @@
-如果我們要使用redis應該如何設定。
+如果我們要使用redis應該如何設定。(此文件已更新到D-Laravel v1.0.0 或 以上的版本)
 
 **一、加入自己的自訂的docker-compose-custom.yml檔。**
 
@@ -17,13 +17,17 @@
 <pre>
  redis:
   image: redis
-  network_mode: "service:web"
+  ports:
+      - "127.0.0.1:6379:6379"
+  networks:
+    - dlaravel_net
 </pre>
 
 **三、完成後，調整為自訂的docker-compose設定檔**
-另外請將redis要開啟的port補web的service的ports內。
-- "6379"
-
+如果要讓自己的host可連redis要開啟的port補
+- "127.0.0.1:6379:6379"
+注意Redis只接開對外，非常容易被入侵:
+The Redis security model is: “it’s totally insecure to let untrusted clients access the system, please protect it from the outside world yourself”. The reason is that, basically, 99.99% of the Redis use cases are inside a sandboxed environment. Security is complex. Adding security features adds complexity. Complexity for 0.01% of use cases is not great, but it is a matter of design philosophy, so you may disagree of course.
 
 **四、再執行./console restart 重啟，看看設定是否有成功。**
 如果我們執行./console ps即可以看到, 6379 port是啟動的
@@ -44,7 +48,7 @@ laravel_web_1     nginx -g daemon off;             Up      127.0.0.1:3306->3306/
 CACHE_DRIVER=redis
 SESSION_DRIVER=redis
 
-REDIS_HOST=127.0.0.1
+REDIS_HOST=redis
 </pre>
 
 最後，記得我們要透過composer安裝所需的依賴套件。
