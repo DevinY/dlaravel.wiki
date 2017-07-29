@@ -4,8 +4,7 @@
 
 先執行./console custom，確認我們將docker-compose.yml link設定到了自訂的設定檔上
 <pre>./console custom</pre>
-再來可用編輯器，貼上docker-compose-redis.yml的image設定到docker-compose.yml或是指令如下:
-<pre>cat samples/docker-compose-redis.yml >> docker-compose.yml</pre>
+再來可用編輯器，貼上service/redis.yml的設定加到docker-compose.yml
 
 因為docker-compose-custom.yml不會進行版本控制，
 
