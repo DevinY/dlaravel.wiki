@@ -1,3 +1,9 @@
+**你可以參考新版本的D-Laravel設定方式，使用.env檔來載入多個YAML檔(D-Laravel v1.2.13):**
+
+https://www.ccc.tc/article/using-multiple-docker-compose-yaml-files-from-different-folder
+
+=======下方為舊版本說明=======
+
 如果我們要使用redis應該如何設定。(此文件已更新到D-Laravel v1.0.0 或 以上的版本)
 
 **一、加入自己的自訂的docker-compose-custom.yml檔。**
