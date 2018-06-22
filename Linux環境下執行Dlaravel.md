@@ -1,4 +1,5 @@
 為了確保大家可以順利的在Linux的環境下執行D-Laravel，大概需注意的重點就是。
+
 使用Linux時，D-Laravel並不允許使用root的身份執行，
 請使用的uid及gid應為1000的使用者來執行D-Laravel。
 
