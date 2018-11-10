@@ -1,4 +1,5 @@
 D-Laravel的專案預設都是本機的IP，
+
 如果有某專案要讓外面的人可以存取時，如何設定呢?
 
 執行./console public 會將samples/nginx/public-default.conf，nginx的設定，
@@ -8,10 +9,13 @@ D-Laravel的專案預設都是本機的IP，
 public-default.conf主要設定，公開的ip可以存取。
 
 因此，將專案資料夾，做個軟連結，即可讓外面的人可以透過ip存取我們的專案了。
+
 在sites的資料夾。
 
 舉例，我們有個proj1的專案，在sites目錄中，所以進入sites目錄，執行如下指令。
+
 產生一個軟連結，叫default，連結到我們的proj1上囉。
+
 因為public-default.conf中，設定了default資料夾是可以透過ip存取的，因此輸入主機的IP就可以開啟proj1的網頁了。
 
 <pre>
