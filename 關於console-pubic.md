@@ -1,3 +1,6 @@
+D-Laravel的專案預設都是本機的IP，
+如果有某專案要讓外面的人可以存取時，如何設定呢?
+
 執行./console public 會將samples/nginx/public-default.conf，nginx的設定，
 
 拷貝到D-Laravel的etc目錄下。
