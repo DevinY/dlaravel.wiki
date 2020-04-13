@@ -1,0 +1,21 @@
+You can go to D-Laravel steps
+1. add dlaravel openssh config
+edit ~/.ssh/config
+<pre>
+Host dlaravel
+ForwardAgent yes
+StrictHostKeyChecking no
+Hostname 127.0.0.1
+User dlaravel
+port 2020
+IdentityFile=~/.ssh/id_rsa
+</pre>
+as you can see above settings, D-Laravel ssh mode using port 2020 as default port.
+and also we disable strict host key checking because we are using docker-compose, 
+The fpm container recreate every time when docker-compose up and down.
+
+2. got do d-laravel folder, and issue command as below:
+./console ssh
+
+3. after containers start up, you can ssh to your fpm container with command as below:
+ssh dlaravel
