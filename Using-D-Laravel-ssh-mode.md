@@ -18,4 +18,6 @@ The fpm container recreate every time when docker-compose up and down.
 ./console ssh
 
 3. after containers start up, you can ssh to your fpm container with command as below:
+<pre>
 ssh dlaravel
+</pre>
