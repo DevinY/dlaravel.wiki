@@ -5,10 +5,12 @@ edit ~/.ssh/config
 Host dlaravel
 ForwardAgent yes
 StrictHostKeyChecking no
+RemoteCommand cd /var/www/html; bash --login
+RequestTTY yes
 Hostname 127.0.0.1
 User dlaravel
 port 2020
-IdentityFile=~/.ssh/id_rsa
+IdentityFile=~/.ssh/dlaravel_rsa
 </pre>
 as you can see above settings, D-Laravel ssh mode using port 2020 as default port.
 and also we disable strict host key checking because we are using docker-compose, 
